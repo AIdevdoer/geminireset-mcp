@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "name": "io.github.AIdevdoer/geminireset-mcp",
   "title": "Gemini Reset",
-  "description": "Did Gemini reset today? Live global Gemini quota resets in Google Antigravity, history, stats and quota rules.",
+  "description": "Did Gemini reset today? Live Gemini quota resets in Google Antigravity, with history and stats.",
   "version": "1.0.0",
   "websiteUrl": "https://geminireset.dev/gemini-reset-mcp",
   "repository": {
